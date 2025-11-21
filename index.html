@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DateTime 20 Styles Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono:wght@400;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    background: #f0f2f5;
+  }
+
+  .datetime-box {
+    width: 200px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 10px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+  }
+
+  span { display: block; margin: 1px 0; }
+
+  /* ---------- 20 New Styles ---------- */
+
+  /* 1. Pastel Blue */
+  .pastel-blue { background:#cce7ff; color:#003366; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+
+  /* 2. Coral Pink */
+  .coral-pink { background:#ff6f61; color:#fff; box-shadow:0 4px 12px rgba(0,0,0,0.2); }
+
+  /* 3. Mint Green */
+  .mint-green { background:#d4f7dc; color:#1a5d3b; box-shadow:0 3px 8px rgba(0,0,0,0.15); }
+
+  /* 4. Deep Purple */
+  .deep-purple { background:#6a0dad; color:#fff; box-shadow:0 5px 15px rgba(0,0,0,0.3); }
+
+  /* 5. Sunset Gradient */
+  .sunset-gradient { background:linear-gradient(135deg,#ff7e5f,#feb47b); color:#fff; }
+
+  /* 6. Cyan Glass */
+  .cyan-glass { background:rgba(0,255,255,0.2); backdrop-filter:blur(8px); border:1px solid rgba(0,255,255,0.4); color:#000; }
+
+  /* 7. Retro Orange */
+  .retro-orange { background:#ff9900; color:#fff; font-family:'Montserrat',sans-serif; box-shadow:0 4px 10px rgba(0,0,0,0.2); }
+
+  /* 8. Steel Gray */
+  .steel-gray { background:#b0b0b0; color:#1a1a1a; box-shadow:inset 2px 2px 5px rgba(0,0,0,0.1); }
+
+  /* 9. Aqua Digital */
+  .aqua-digital { background:#002b36; color:#00ffff; font-family:'Roboto Mono',monospace; box-shadow:0 0 12px #00ffff55; }
+
+  /* 10. Soft Lavender */
+  .soft-lavender { background:#e6e6fa; color:#4b0082; box-shadow:0 4px 12px rgba(0,0,0,0.1); }
+
+  /* 11. Forest Green */
+  .forest-green { background:#228b22; color:#fff; box-shadow:0 5px 15px rgba(0,0,0,0.3); }
+
+  /* 12. Light Gold */
+  .light-gold { background:#fff8dc; color:#b8860b; border:1px solid #ffd700; box-shadow:0 4px 10px rgba(255,215,0,0.3); }
+
+  /* 13. Neon Pink */
+  .neon-pink { background:#1a001a; color:#ff00ff; font-family:'Orbitron',sans-serif; box-shadow:0 0 10px #ff00ff88; }
+
+  /* 14. Dark Teal Glass */
+  .dark-teal-glass { background:rgba(0,128,128,0.3); backdrop-filter:blur(8px); border:1px solid rgba(0,128,128,0.4); color:#fff; }
+
+  /* 15. Warm Beige */
+  .warm-beige { background:#f5f5dc; color:#8b4513; box-shadow:0 3px 8px rgba(0,0,0,0.1); }
+
+  /* 16. Ocean Blue Gradient */
+  .ocean-gradient { background:linear-gradient(135deg,#1e3c72,#2a5298); color:#fff; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+
+  /* 17. Light Coral Glass */
+  .light-coral-glass { background:rgba(240,128,128,0.2); backdrop-filter:blur(6px); border:1px solid rgba(240,128,128,0.4); color:#fff; }
+
+  /* 18. Midnight Blue Digital */
+  .midnight-digital { background:#000033; color:#33ccff; font-family:'Roboto Mono',monospace; box-shadow:0 0 15px #33ccff88; }
+
+  /* 19. Lemon Yellow */
+  .lemon-yellow { background:#fffacd; color:#666600; box-shadow:0 3px 10px rgba(0,0,0,0.1); }
+
+  /* 20. Pink Gradient */
+  .pink-gradient { background:linear-gradient(135deg,#ff9a9e,#fad0c4); color:#333; box-shadow:0 4px 12px rgba(0,0,0,0.2); }
+
+</style>
+</head>
+<body>
+
+  <div class="datetime-box pastel-blue"><span id="d1">--/--/----</span><span id="t1">--:--:--</span><span id="w1">---</span></div>
+  <div class="datetime-box coral-pink"><span id="d2">--/--/----</span><span id="t2">--:--:--</span><span id="w2">---</span></div>
+  <div class="datetime-box mint-green"><span id="d3">--/--/----</span><span id="t3">--:--:--</span><span id="w3">---</span></div>
+  <div class="datetime-box deep-purple"><span id="d4">--/--/----</span><span id="t4">--:--:--</span><span id="w4">---</span></div>
+  <div class="datetime-box sunset-gradient"><span id="d5">--/--/----</span><span id="t5">--:--:--</span><span id="w5">---</span></div>
+  <div class="datetime-box cyan-glass"><span id="d6">--/--/----</span><span id="t6">--:--:--</span><span id="w6">---</span></div>
+  <div class="datetime-box retro-orange"><span id="d7">--/--/----</span><span id="t7">--:--:--</span><span id="w7">---</span></div>
+  <div class="datetime-box steel-gray"><span id="d8">--/--/----</span><span id="t8">--:--:--</span><span id="w8">---</span></div>
+  <div class="datetime-box aqua-digital"><span id="d9">--/--/----</span><span id="t9">--:--:--</span><span id="w9">---</span></div>
+  <div class="datetime-box soft-lavender"><span id="d10">--/--/----</span><span id="t10">--:--:--</span><span id="w10">---</span></div>
+
+  <div class="datetime-box forest-green"><span id="d11">--/--/----</span><span id="t11">--:--:--</span><span id="w11">---</span></div>
+  <div class="datetime-box light-gold"><span id="d12">--/--/----</span><span id="t12">--:--:--</span><span id="w12">---</span></div>
+  <div class="datetime-box neon-pink"><span id="d13">--/--/----</span><span id="t13">--:--:--</span><span id="w13">---</span></div>
+  <div class="datetime-box dark-teal-glass"><span id="d14">--/--/----</span><span id="t14">--:--:--</span><span id="w14">---</span></div>
+  <div class="datetime-box warm-beige"><span id="d15">--/--/----</span><span id="t15">--:--:--</span><span id="w15">---</span></div>
+  <div class="datetime-box ocean-gradient"><span id="d16">--/--/----</span><span id="t16">--:--:--</span><span id="w16">---</span></div>
+  <div class="datetime-box light-coral-glass"><span id="d17">--/--/----</span><span id="t17">--:--:--</span><span id="w17">---</span></div>
+  <div class="datetime-box midnight-digital"><span id="d18">--/--/----</span><span id="t18">--:--:--</span><span id="w18">---</span></div>
+  <div class="datetime-box lemon-yellow"><span id="d19">--/--/----</span><span id="t19">--:--:--</span><span id="w19">---</span></div>
+  <div class="datetime-box pink-gradient"><span id="d20">--/--/----</span><span id="t20">--:--:--</span><span id="w20">---</span></div>
+
+<script>
+function updateDateTime(){
+  const now = new Date();
+  const options = { weekday:'long' };
+  const date = now.toLocaleDateString('en-GB');
+  const time = now.toLocaleTimeString('en-US');
+  const weekday = now.toLocaleDateString('en-GB',options);
+
+  for(let i=1;i<=20;i++){
+    document.getElementById('d'+i).textContent=date;
+    document.getElementById('t'+i).textContent=time;
+    document.getElementById('w'+i).textContent=weekday;
+  }
+}
+setInterval(updateDateTime,1000);
+updateDateTime();
+</script>
+</body>
+</html>
